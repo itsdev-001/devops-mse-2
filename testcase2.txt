@@ -1,0 +1,18 @@
+<3>WSL (840 - Relay) ERROR: CreateProcessParseCommon:1003: getpwuid(1000) failed 17
+root@DESKTOP-MVVDUMQ:~# cd ~
+root@DESKTOP-MVVDUMQ:~# pwd
+/root
+root@DESKTOP-MVVDUMQ:~# touch index.html
+root@DESKTOP-MVVDUMQ:~# ls
+index.html
+root@DESKTOP-MVVDUMQ:~# echo "<h1>Hello</h1>" > index.html
+root@DESKTOP-MVVDUMQ:~# cat index.html
+<h1>Hello</h1>
+root@DESKTOP-MVVDUMQ:~# ls -l index.html
+-rw-r--r-- 1 root root 15 Apr 23 22:05 index.html
+root@DESKTOP-MVVDUMQ:~#
+
+
+
+
+

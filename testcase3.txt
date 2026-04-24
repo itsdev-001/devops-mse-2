@@ -1,0 +1,41 @@
+root@DESKTOP-MVVDUMQ:~/nodejs-api# mkdir nodejs-api
+root@DESKTOP-MVVDUMQ:~/nodejs-api# cd nodejs-api
+root@DESKTOP-MVVDUMQ:~/nodejs-api/nodejs-api# npm init -y
+Wrote to \\wsl.localhost\Ubuntu\root\nodejs-api\nodejs-api\package.json:
+
+{
+  "name": "nodejs-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
+
+
+root@DESKTOP-MVVDUMQ:~/nodejs-api/nodejs-api# npm install express
+
+added 65 packages, and audited 66 packages in 7s
+
+22 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+root@DESKTOP-MVVDUMQ:~/nodejs-api/nodejs-api# npm install --save-dev @types/express
+
+added 11 packages, and audited 77 packages in 5s
+
+22 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+root@DESKTOP-MVVDUMQ:~/nodejs-api/nodejs-api# touch index.js
+root@DESKTOP-MVVDUMQ:~/nodejs-api/nodejs-api# cat index.js
+root@DESKTOP-MVVDUMQ:~/nodejs-api/nodejs-api# nano index.js
+root@DESKTOP-MVVDUMQ:~/nodejs-api/nodejs-api# node index.js
+Server running on port 8080

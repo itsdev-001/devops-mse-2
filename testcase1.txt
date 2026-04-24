@@ -1,0 +1,55 @@
+# whoami
+root
+# w
+ 21:55:13 up 2 min,  1 user,  load average: 0.01, 0.00, 0.00
+USER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU  WHAT
+root     pts/1    -                21:53    1:28   0.01s  0.01s -bash
+# last
+reboot   system boot  6.6.87.2-microso Thu Apr 23 21:52   still running
+reboot   system boot  6.6.87.2-microso Sun Apr 19 15:16   still running
+reboot   system boot  6.6.87.2-microso Mon Apr 13 13:26   still running
+reboot   system boot  6.6.87.2-microso Mon Apr 13 11:19   still running
+reboot   system boot  6.6.87.2-microso Mon Apr 13 11:17   still running
+reboot   system boot  6.6.87.2-microso Wed Apr  8 21:13   still running
+reboot   system boot  6.6.87.2-microso Wed Apr  8 09:57   still running
+reboot   system boot  6.6.87.2-microso Tue Apr  7 22:36   still running
+reboot   system boot  6.6.87.2-microso Sun Apr  5 21:15   still running
+reboot   system boot  6.6.87.2-microso Fri Mar 27 01:33   still running
+reboot   system boot  6.6.87.2-microso Tue Mar 24 23:40   still running
+reboot   system boot  6.6.87.2-microso Thu Feb 26 21:37   still running
+reboot   system boot  6.6.87.2-microso Mon Feb 16 22:07   still running
+reboot   system boot  6.6.87.2-microso Mon Feb  2 00:23   still running
+reboot   system boot  6.6.87.2-microso Sat Oct  4 12:52   still running
+reboot   system boot  6.6.87.2-microso Sat Oct  4 12:47   still running
+
+wtmp begins Sat Oct  4 12:47:23 2025
+# hostname
+DESKTOP-MVVDUMQ
+# uptime
+ 21:55:34 up 2 min,  1 user,  load average: 0.00, 0.00, 0.00
+# groupadd developers
+# groupadd qa
+# useradd -m aman
+# useradd -m ritu
+# useradd -m karan
+# usermod -aG developers aman
+# usermod -aG developers ritu
+# usermod -aG qa karan
+# id aman
+uid=1002(aman) gid=1004(aman) groups=1004(aman),1002(developers)
+# id ritu
+uid=1003(ritu) gid=1005(ritu) groups=1005(ritu),1002(developers)
+# id karan
+uid=1004(karan) gid=1006(karan) groups=1006(karan),1003(qa)
+# pkill -u ritu
+# userdel -r ritu
+userdel: ritu mail spool (/var/mail/ritu) not found
+# id ritu
+id: ‘ritu’: no such user
+# ^C
+#
+
+
+
+
+
